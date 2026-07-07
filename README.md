@@ -4,7 +4,7 @@
 - Name: Simran Gupta
 - Department: Biotechnology
 - Semester: 5th Semester
-- University: (vivekanand education society of arts science and commerce)
+- University: (vivekanand education society college of arts science and commerce)
 
 ## 📋 Project Title
 In Silico Molecular Docking and ADMET Analysis 
